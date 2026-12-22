@@ -11,3 +11,20 @@ music/
 pictures/
 podcasts/
 shared/
+
+# Android build output
+.gradle/
+build/
+app/build/
+
+# Local backend data and environments
+backend/.venv/
+backend/.pytest_cache/
+backend/*.db
+backend/storage/
+backend/.env
+**/__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
