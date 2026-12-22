@@ -319,8 +319,12 @@ def build_apk():
     environment["PATH"] = str(Path(java).parent) + os.pathsep + environment.get("PATH", "")
     environment["ANDROID_HOME"] = str(sdk)
     environment["ANDROID_SDK_ROOT"] = str(sdk)
+    if os.name == "nt":
+        command = ["cmd.exe", "/c", "gradlew.bat", "assembleDebug"]
+    else:
+        command = ["./gradlew", "assembleDebug"]
     result = subprocess.run(
-        ["bash", "./gradlew", "assembleDebug"],
+        command,
         cwd=ROOT,
         env=environment,
         check=False,

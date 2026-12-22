@@ -46,13 +46,13 @@ pip install -r requirements.txt
 export JWT_SECRET="$(openssl rand -hex 32)"
 export DATABASE_URL="sqlite:///./vaultnet.db"
 export STORAGE_ROOT="$PWD/storage"
-uvicorn app.main:app --host 0.0.0.0 --port 8000
+uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 
 The API is available at `http://127.0.0.1:8000` for local command-line
-development. For PostgreSQL with Docker Compose, run the wizard and select its
-Docker option. The API binds to localhost by default; enabling Caddy exposes
-HTTPS on ports 80 and 443.
+development. Keep this development server bound to localhost. For PostgreSQL
+with Docker Compose, run the wizard and select its Docker option. The API binds
+to localhost by default; enabling Caddy exposes HTTPS on ports 80 and 443.
 
 The Android app requires an HTTPS URL with a certificate trusted by the
 device. Put the backend behind a TLS reverse proxy before connecting a device.

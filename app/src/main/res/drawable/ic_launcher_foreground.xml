@@ -36,7 +36,7 @@
         android:pathData="M62,55 H84 V73 C84,75 82,77 80,77 H66 C64,77 62,75 62,73 Z" />
     <path
         android:fillColor="@color/vaultnet_olive_drab"
-        android:pathData="M73,61 a2.5,2.5 0,1 0,0.01 0 M72,63 H74 V69 H72 Z" />
+        android:pathData="M73,60 C71.3,60 70,61.3 70,63 C70,64.1 70.6,65.1 71.5,65.6 V69 H74.5 V65.6 C75.4,65.1 76,64.1 76,63 C76,61.3 74.7,60 73,60 Z" />
     <path
         android:fillColor="@android:color/transparent"
         android:pathData="M43,84 L46,89 L49,84 M53,89 V84 L59,89 V84"
