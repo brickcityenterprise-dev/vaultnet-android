@@ -11,3 +11,11 @@ music/
 pictures/
 podcasts/
 shared/
+
+# Gradle and Android build output
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
